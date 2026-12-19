@@ -9,6 +9,17 @@
   <link rel="stylesheet" href="./css/index.css" />
   <link href="./css/all.css" rel="stylesheet">
   <meta name="viewport" content="initial-scale=1, maximum-scale=1"/>
+  <link rel="manifest" href="./manifest.json">
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js')
+        .then(function(reg) {
+          console.log('Service Worker Registered', reg);
+        }).catch(function(err) {
+          console.log('Service Worker Registration Failed', err);
+        });
+    }
+  </script>
 <script type="text/javascript" src="./languages.js"></script>
 <script type="text/javascript" src="./kubo-rpc-client.js"></script>
 <script type="text/javascript" src="./config.js"></script>

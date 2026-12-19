@@ -1,0 +1,38 @@
+[
+    {
+        "id": "1",
+        "wordWithStod": "hund",
+        "wordNoStod": "hun",
+        "meaningWithStod": "Dog",
+        "meaningNoStod": "She",
+        "correctAnswer": "stod",
+        "audio": "hund.mp3"
+    },
+    {
+        "id": "2",
+        "wordWithStod": "minder",
+        "wordNoStod": "minder",
+        "meaningWithStod": "Memories",
+        "meaningNoStod": "Reminds",
+        "correctAnswer": "no_stod",
+        "audio": "minder_verb.mp3"
+    },
+    {
+        "id": "3",
+        "wordWithStod": "bønder",
+        "wordNoStod": "bønner",
+        "meaningWithStod": "Farmers",
+        "meaningNoStod": "Beans",
+        "correctAnswer": "stod",
+        "audio": "bonder.mp3"
+    },
+    {
+        "id": "4",
+        "wordWithStod": "skallen",
+        "wordNoStod": "skalen",
+        "meaningWithStod": "The shell",
+        "meaningNoStod": "The scale",
+        "correctAnswer": "no_stod",
+        "audio": "skalen.mp3"
+    }
+]

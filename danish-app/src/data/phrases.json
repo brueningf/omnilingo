@@ -1,0 +1,23 @@
+[
+    {
+        "id": "1",
+        "danish": "Jeg vil gerne have en kop kaffe.",
+        "english": "I would like a cup of coffee.",
+        "audio": "kaffe.mp3",
+        "difficulty": "beginner"
+    },
+    {
+        "id": "2",
+        "danish": "Hvor ligger togstationen?",
+        "english": "Where is the train station?",
+        "audio": "togstation.mp3",
+        "difficulty": "beginner"
+    },
+    {
+        "id": "3",
+        "danish": "Det blæser meget i dag.",
+        "english": "It is very windy today.",
+        "audio": "blaeser.mp3",
+        "difficulty": "intermediate"
+    }
+]
